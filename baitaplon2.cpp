@@ -253,7 +253,7 @@ void Manager::removeContainer(){
 	//neu hang doi co container th́ them vao chong vua xuat
 	if(removed==true && q.emptyQueue()==0){
 		q.deQueue(out);
-		array[x].pushStack(out);
+		addContainer(out);
 	}
 }
 //show 1 container khi nhap id
@@ -324,3 +324,4 @@ int main(){
 	}while(choice!=5);
 	return 0;
 }
+
